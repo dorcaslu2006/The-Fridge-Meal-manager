@@ -1,0 +1,10 @@
+{"spendings": [
+    {
+        "amount": 200,
+        "budget": 150
+    },
+    {
+        "amount": 0,
+        "budget": 300
+    }
+]}

@@ -1,0 +1,34 @@
+{"dishes": [
+    {
+        "name": "soup",
+        "ingredients": [
+            {
+                "quantity": 1,
+                "name": "chicken",
+                "category": "meat"
+            },
+            {
+                "quantity": 3,
+                "name": "carrot",
+                "category": "vegetable"
+            }
+        ],
+        "prepTime": 30
+    },
+    {
+        "name": "pie",
+        "ingredients": [
+            {
+                "quantity": 2,
+                "name": "apple",
+                "category": "fruit"
+            },
+            {
+                "quantity": 1,
+                "name": "banana",
+                "category": "fruit"
+            }
+        ],
+        "prepTime": 60
+    }
+]}

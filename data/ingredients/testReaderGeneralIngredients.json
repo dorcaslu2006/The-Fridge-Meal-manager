@@ -1,0 +1,10 @@
+{
+    "ingredients": [
+        { 
+            "name": "apple", "category": "fruit", "quantity": 2 
+        },
+        {
+            "name": "chicken", "category": "meat", "quantity": 1 
+        }
+    ]
+}

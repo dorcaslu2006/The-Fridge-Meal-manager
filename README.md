@@ -15,22 +15,23 @@ With all the above, I believe this project is an awesome approach to real life e
 
 ## User Stories  
 
-- As a user, I want to be able to add food to the fridge and specify the name and quantity.  
-- As a user, I want to be able to view the list of food in my fridge.  
-- As a user, I want to be able to add family members.  
-- As a user, I want to be able to add preferences/allergies for family members.  
-- As a user, I want to be able to add dishes to my meal collection and specify the name, preparation time and list of ingredients.  
-- As a user, I want to be able to remove dishes from my meal collection.  
-- As a user, I want to be able to view my meal collection.  
-- As a user, I want to be able to mark a dish as favourite.  
-- As a user, I want to be able to filter dishes base on preferences, things in the fridge or the amount of time I have for cooking.  
-- As a user, I want to be able to update food in the fridge if used for a meal.  
-- As a user, I want to be able to view a grocery list for planed meal.  
-- As a user, I want to be able to record my monthly spent on grocery.  
-- As a user, I want to be able to see my list of spending on grocery and the average.  
-- As a user, I want to be able to get alerted when my spent is >= my monthly budget.  
-- As a user, I want to be given the option to save all of my application status to device.  
-- As a user, I want to be given the option to load all of my application status from device.  
+As a user, I want to be able to:
+- add food to the fridge and specify the name and quantity   
+- view the list of food in my fridge   
+- add family members   
+- add preferences/allergies for family members   
+- add dishes to my meal collection and specify the name, preparation time and list of ingredients   
+- remove dishes from my meal collection   
+- view my meal collection   
+- mark a dish as favourite   
+- filter dishes base on preferences, things in the fridge or the amount of time I have for cooking   
+- update food in the fridge if used for a meal   
+- view a grocery list for planed meal   
+- record my monthly spent on grocery   
+- see my list of spending on grocery and the average   
+- get alerted when my spent is >= my monthly budget   
+- save all of my application status to device   
+- load all of my application status from device   
 
 ## Instructions for End User  
 
@@ -45,20 +46,3 @@ With all the above, I believe this project is an awesome approach to real life e
 5. You can save the state of my application by clicking the "Save Data" button on the home page. Then a window will say "Data saved!". Press "phew, all saved" button to return to home page.  
 
 6. You can reload the state of my application by clicking the "Load Data" button on the home page. Then a window will say "Data loaded!". Press "ready to organize" button to return to home page.  
-
-## Phase 4: Task 2  
-
-Sun Mar 30 17:53:49 PDT 2025
-New ingredients added to fridge!
-Sun Mar 30 17:53:56 PDT 2025
-New ingredients added to fridge!
-Sun Mar 30 17:53:59 PDT 2025
-Ingredients filtered by category!
-Sun Mar 30 17:54:03 PDT 2025
-New ingredients added to fridge!
-Sun Mar 30 17:54:08 PDT 2025
-Ingredients filtered by category!
-
-## Phase 4: Task 3
-
-Looking at my UML diagram, I believe refactoring unnecessary fields would improve clarity of my design. For example, some fields aren't as significant in purpose, since they might've been used once and never modified again. I noticed some duplicated codes, which I would like to make helper methods to reduce that. This also relates to pre-designing/planning before actual coding. If more planning was done previously, I would have a better idea of what's needed and what might be needed multiple times. Lastly, I would consider updating implementation of the "updateIngredients()" method in the Ingredients class. Instead of adding a list of ingredients at once, adding ingredients one at a time is more suitable. The method could then be used by other methods that also wish to add ingredients, but only requires a single ingredient to be added.
